@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1c">
+<title>ROYALE VIDEO AI</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: linear-gradient(145deg, #101c39, #050812);
+}
+
+header {
+  text-align: center;
+  padding: 35px 15px 20px;
+}
+
+.crown {
+  font-size: 55px;
+}
+
+h1 {
+  color: #f5ca61;
+  letter-spacing: 2px;
+  font-size: 27px;
+}
+
+header p {
+  color: #c5cce0;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+  padding: 15px;
+}
+
+.card {
+  background: #131d32;
+  border: 1px solid #354463;
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #f5ca61;
+}
+
+label {
+  display: block;
+  margin: 17px 0 8px;
+  font-weight: bold;
+}
+
+textarea, select {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #596782;
+  background: #080f20;
+  color: white;
+  font-size: 16px;
+}
+
+textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #d5a43e, #ffe39b);
+  color: #17120a;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.notice {
+  background: #302814;
+  border: 1px solid #8c702f;
+  border-radius: 10px;
+  padding: 14px;
+  color: #ffe6a8;
+  line-height: 1.5;
+  margin-top: 18px;
+}
+
+.small {
+  color: #aeb8cc;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aeb8cc;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="crown">👑</div>
+  <h1>ROYALE VIDEO AI</h1>
+  <p>Ton studio vidéo intelligent</p>
+</header>
+
+<div class="container">
+
+  <section class="card">
+    <h2>🎬 Créer une vidéo</h2>
+
+    <label for="description">
+      Décris la vidéo que tu souhaites
+    </label>
+
+    <textarea id="description"
+      placeholder="Exemple : crée une belle publicité avec une voix française..."></textarea>
+
+    <label for="duration">Durée de la vidéo</label>
+    <select id="duration">
+      <option>30 secondes</option>
+      <option>1 minute</option>
+      <option selected>2 minutes</option>
+    </select>
+
+    <label for="format">Format vidéo</label>
+    <select id="format">
+      <option>Vertical 9:16 - TikTok</option>
+      <option>Carré 1:1</option>
+      <option>Paysage 16:9 - YouTube</option>
+    </select>
+
+    <label for="voice">Voix de la vidéo</label>
+    <select id="voice">
+      <option>Voix française</option>
+      <option>Sans voix</option>
+    </select>
+
+    <div class="notice">
+      <strong>⚙️ Moteur vidéo à connecter</strong><br>
+      L'interface est prête. La création réelle des vidéos
+      nécessite encore un service de génération vidéo.
+    </div>
+
+    <button onclick="preparerVideo()">
+      PRÉPARER MA VIDÉO
+    </button>
+
+    <p id="resultat" class="small"></p>
+  </section>
+
+  <section class="card">
+    <h2>✨ Les fonctionnalités prévues</h2>
+    <p>🎥 Création de vidéos à partir d'un texte</p>
+    <p>🎙️ Voix française</p>
+    <p>🎵 Musique et images</p>
+    <p>📱 Formats TikTok, Facebook et YouTube</p>
+    <p>⬇️ Téléchargement sur téléphone</p>
+    <p>👑 Objectif : 2 vidéos par jour de 2 minutes</p>
+  </section>
+
+  <footer>
+    ROYALE VIDEO AI © 2026
+    <br>Le studio vidéo royal
+  </footer>
+
+</div>
+
+<script>
+function preparerVideo() {
+  const description =
+    document.getElementById("description").value.trim();
+
+  const resultat = document.getElementById("resultat");
+
+  if (!description) {
+    resultat.textContent =
+      "Écris d'abord la description de ta vidéo.";
+    return;
+  }
+
+  resultat.textContent =
+    "Ta demande est prête. Le moteur de génération vidéo doit encore être connecté pour créer le fichier vidéo.";
+}
+</script>
+
+</body>
+</html>
